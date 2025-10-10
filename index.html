@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Double Trouble Studio - A creative digital agency specializing in marketing, PR, events, and celebrity collaborations.">
+  <title>Double Trouble Studio - Creative Digital Agency</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body class="min-h-screen">
+  <!-- Header -->
+  <header class="fixed w-full z-50 bg-black py-5">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <a href="index.html" class="relative z-10">
+        <div class="flex items-center">
+          <div class="w-12 h-12 relative">
+            <svg viewBox="0 0 100 100" class="w-full h-full">
+              <path d="M50 0 C 60 0, 70 10, 70 20 L 70 40 L 50 40 L 30 40 L 30 20 C 30 10, 40 0, 50 0" fill="white" />
+              <path d="M50 40 C 60 40, 70 50, 70 60 L 70 80 C 70 90, 60 100, 50 100 C 40 100, 30 90, 30 80 L 30 60 C 30 50, 40 40, 50 40" fill="white" />
+              <path d="M50 40 L 50 70 L 60 70 L 60 60 L 50 60" fill="black" />
+            </svg>
+          </div>
+          <span class="ml-3 text-sm tracking-widest uppercase font-light">Double Trouble Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="index.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Home</a>
+        <a href="about.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">About</a>
+        <a href="services.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Services</a>
+        <a href="clients.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Clients</a>
+        <a href="blog.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Blog</a>
+        <a href="contact.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden z-10 relative" id="mobile-menu-button">
+        <div class="w-6 flex flex-col justify-center items-center">
+          <span class="block w-full h-px bg-white mb-1"></span>
+          <span class="block w-full h-px bg-white mb-1"></span>
+          <span class="block w-full h-px bg-white"></span>
+        </div>
+      </button>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="fixed inset-0 bg-black bg-opacity-95 z-40 hidden flex flex-col items-center justify-center">
+        <nav class="flex flex-col items-center space-y-8">
+          <a href="index.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Home</a>
+          <a href="about.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">About</a>
+          <a href="services.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Services</a>
+          <a href="clients.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Clients</a>
+          <a href="blog.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Blog</a>
+          <a href="contact.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16 animate-fade-in">
+          <h1 class="text-4xl md:text-7xl font-bold mb-6">We create movements,<br>not just marketing.</h1>
+          <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto animate-slide-up">
+            A creative digital agency specializing in marketing, PR, events, and celebrity collaborations.
+          </p>
+        </div>
+        <div class="flex justify-center mt-12">
+          <a href="services.html" class="border border-white px-8 py-3 font-medium hover:bg-white hover:text-black transition-all duration-300">
+            Explore Our Services
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Preview -->
+    <section id="about" class="py-24 px-6 bg-gray-950">
+      <div class="container mx-auto max-w-6xl">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="md:w-1/2">
+            <div class="aspect-square bg-gray-900 animate-fade-in">
+              <img src="images/about-image.jpg" alt="Double Trouble Studio Team" class="w-full h-full object-cover">
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">About Double Trouble</h2>
+            <p class="text-gray-400 mb-8 text-lg leading-relaxed">
+              Founded in 2020, Double Trouble Studio has quickly established itself as a leading creative agency. We blend strategic thinking with bold creativity to deliver results that exceed expectations.
+            </p>
+            <a href="about.html" class="text-sm uppercase tracking-wider flex items-center group">
+              Learn More About Us
+              <span class="ml-2 transform group-hover:translate-x-2 transition-transform">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section id="services" class="py-24 px-6">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-5xl font-bold mb-6">Our Services</h2>
+          <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+            Comprehensive solutions tailored to elevate your brand in today's competitive landscape.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Service Card 1 -->
+          <div class="bg-gray-900 p-8 border border-gray-800 hover:border-white transition-all duration-300 hover:-translate-y-2">
+            <div class="text-4xl mb-4">🚀</div>
+            <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+            <p class="text-gray-400 mb-6">Strategic digital campaigns that drive engagement and conversions through data-driven approaches.</p>
+            <a href="services.html#digital-marketing" class="text-sm uppercase tracking-wider flex items-center group">
+              Learn More
+              <span class="ml-2 transform group-hover:translate-x-2 transition-transform">→</span>
+            </a>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="bg-gray-900 p-8 border border-gray-800 hover:border-white transition-all duration-300 hover:-translate-y-2">
+            <div class="text-4xl mb-4">📣</div>
+            <h3 class="text-xl font-bold mb-3">PR</h3>
+            <p class="text-gray-400 mb-6">Building and maintaining your public image through strategic communications and media relations.</p>
+            <a href="services.html#pr" class="text-sm uppercase tracking-wider flex items-center group">
+              Learn More
+              <span class="ml-2 transform group-hover:translate-x-2 transition-transform">→</span>
+            </a>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="bg-gray-900 p-8 border border-gray-800 hover:border-white transition-all duration-300 hover:-translate-y-2">
+            <div class="text-4xl mb-4">🎭</div>
+            <h3 class="text-xl font-bold mb-3">Events</h3>
+            <p class="text-gray-400 mb-6">Conceptualizing and executing memorable events that amplify your brand message.</p>
+            <a href="services.html#events" class="text-sm uppercase tracking-wider flex items-center group">
+              Learn More
+              <span class="ml-2 transform group-hover:translate-x-2 transition-transform">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Edge Section -->
+    <section class="py-24 px-6 bg-gray-950">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-5xl font-bold mb-6">Our Edge</h2>
+          <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+            What sets us apart from the competition and makes us your ideal partner.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="p-8 border border-gray-800">
+            <h3 class="text-xl font-bold mb-4">Strategic Approach</h3>
+            <p class="text-gray-400">We don't just execute—we strategize. Every campaign begins with thorough research and planning.</p>
+          </div>
+          <div class="p-8 border border-gray-800">
+            <h3 class="text-xl font-bold mb-4">Creative Excellence</h3>
+            <p class="text-gray-400">Our team of creatives brings fresh perspectives and innovative ideas to every project.</p>
+          </div>
+          <div class="p-8 border border-gray-800">
+            <h3 class="text-xl font-bold mb-4">Industry Connections</h3>
+            <p class="text-gray-400">With our extensive network, we connect brands with the right partners and platforms.</p>
+          </div>
+          <div class="p-8 border border-gray-800">
+            <h3 class="text-xl font-bold mb-4">Measurable Results</h3>
+            <p class="text-gray-400">We believe in accountability and provide detailed analytics to track campaign performance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6">
+      <div class="container mx-auto max-w-6xl text-center">
+        <h2 class="text-3xl md:text-5xl font-bold mb-6">Ready to elevate your brand?</h2>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-10">
+          Let's create something extraordinary together. Our team is ready to bring your vision to life.
+        </p>
+        <a href="contact.html" class="inline-block border border-white px-8 py-3 font-medium hover:bg-white hover:text-black transition-all duration-300">
+          Contact Us
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-16 border-t border-gray-800">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <h3 class="text-xl font-bold mb-6">Double Trouble Studio</h3>
+          <p class="text-gray-400 mb-6">
+            We create movements, not just marketing. A creative digital agency specializing in marketing, PR, events, and celebrity collaborations.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/instagram.svg" alt="Instagram" class="w-5 h-5">
+            </a>
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/twitter.svg" alt="Twitter" class="w-5 h-5">
+            </a>
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/facebook.svg" alt="Facebook" class="w-5 h-5">
+            </a>
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/linkedin.svg" alt="LinkedIn" class="w-5 h-5">
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Home</a></li>
+            <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">About</a></li>
+            <li><a href="services.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Services</a></li>
+            <li><a href="clients.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Clients</a></li>
+            <li><a href="blog.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Blog</a></li>
+            <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+          <address class="not-italic text-gray-400">
+            <p class="mb-3">123 Creative Avenue</p>
+            <p class="mb-3">New York, NY 10001</p>
+            <p class="mb-3">
+              <a href="mailto:hello@doubletroublestudio.com" class="hover:text-white transition-colors">
+                hello@doubletroublestudio.com
+              </a>
+            </p>
+            <p>
+              <a href="tel:+12125551234" class="hover:text-white transition-colors">
+                +1 (212) 555-1234
+              </a>
+            </p>
+          </address>
+        </div>
+      </div>
+      
+      <div class="mt-16 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+        <p>&copy; 2023 Double Trouble Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

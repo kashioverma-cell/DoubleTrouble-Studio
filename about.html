@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Double Trouble Studio - Learn about our creative agency, our mission, values, and the team behind our innovative marketing solutions.">
+  <title>About - Double Trouble Studio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body class="min-h-screen">
+  <!-- Header -->
+  <header class="fixed w-full z-50 bg-black py-5">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <a href="index.html" class="relative z-10">
+        <div class="flex items-center">
+          <div class="w-12 h-12 relative">
+            <svg viewBox="0 0 100 100" class="w-full h-full">
+              <path d="M50 0 C 60 0, 70 10, 70 20 L 70 40 L 50 40 L 30 40 L 30 20 C 30 10, 40 0, 50 0" fill="white" />
+              <path d="M50 40 C 60 40, 70 50, 70 60 L 70 80 C 70 90, 60 100, 50 100 C 40 100, 30 90, 30 80 L 30 60 C 30 50, 40 40, 50 40" fill="white" />
+              <path d="M50 40 L 50 70 L 60 70 L 60 60 L 50 60" fill="black" />
+            </svg>
+          </div>
+          <span class="ml-3 text-sm tracking-widest uppercase font-light">Double Trouble Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="index.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Home</a>
+        <a href="about.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">About</a>
+        <a href="services.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Services</a>
+        <a href="clients.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Clients</a>
+        <a href="blog.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Blog</a>
+        <a href="contact.html" class="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors relative group hover-underline">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden z-10 relative" id="mobile-menu-button">
+        <div class="w-6 flex flex-col justify-center items-center">
+          <span class="block w-full h-px bg-white mb-1"></span>
+          <span class="block w-full h-px bg-white mb-1"></span>
+          <span class="block w-full h-px bg-white"></span>
+        </div>
+      </button>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="fixed inset-0 bg-black bg-opacity-95 z-40 hidden flex flex-col items-center justify-center">
+        <nav class="flex flex-col items-center space-y-8">
+          <a href="index.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Home</a>
+          <a href="about.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">About</a>
+          <a href="services.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Services</a>
+          <a href="clients.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Clients</a>
+          <a href="blog.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Blog</a>
+          <a href="contact.html" class="text-2xl uppercase tracking-wider hover:text-gray-300 transition-colors">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16 animate-fade-in">
+          <h1 class="text-4xl md:text-7xl font-bold mb-6">About Us</h1>
+          <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto animate-slide-up">
+            We create movements, not just marketing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-16 px-6">
+      <div class="container mx-auto max-w-6xl">
+        <div class="flex flex-col md:flex-row items-center gap-12 reveal">
+          <div class="md:w-1/2">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Story</h2>
+            <p class="text-gray-400 mb-6 text-lg leading-relaxed">
+              Double Trouble Studio was founded in 2015 with a simple mission: to create marketing that matters. We saw a gap in the industry where creativity was being sacrificed for metrics, and authentic storytelling was being replaced by formulaic approaches.
+            </p>
+            <p class="text-gray-400 mb-6 text-lg leading-relaxed">
+              Our founders, both with backgrounds in traditional marketing and digital innovation, joined forces to build an agency that would bridge the gap between data-driven strategies and creative excellence.
+            </p>
+            <p class="text-gray-400 text-lg leading-relaxed">
+              Today, we're a team of 30+ creatives, strategists, and technologists working together to help brands find their voice and make meaningful connections with their audiences.
+            </p>
+          </div>
+          <div class="md:w-1/2">
+            <div class="aspect-square bg-gray-900 relative">
+              <!-- Placeholder for image -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Values Section -->
+    <section class="py-16 px-6 bg-gray-950">
+      <div class="container mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Our Values</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Value 1 -->
+          <div class="p-8 border border-gray-800 reveal">
+            <div class="text-4xl mb-4">💡</div>
+            <h3 class="text-xl font-bold mb-3">Creative Boldness</h3>
+            <p class="text-gray-400">
+              We believe in taking creative risks and challenging conventions. The most memorable campaigns are those that dare to be different.
+            </p>
+          </div>
+
+          <!-- Value 2 -->
+          <div class="p-8 border border-gray-800 reveal">
+            <div class="text-4xl mb-4">🤝</div>
+            <h3 class="text-xl font-bold mb-3">Authentic Partnerships</h3>
+            <p class="text-gray-400">
+              We view our clients as partners, not just accounts. We invest in understanding your business as if it were our own.
+            </p>
+          </div>
+
+          <!-- Value 3 -->
+          <div class="p-8 border border-gray-800 reveal">
+            <div class="text-4xl mb-4">📊</div>
+            <h3 class="text-xl font-bold mb-3">Data-Informed Creativity</h3>
+            <p class="text-gray-400">
+              We balance creative intuition with analytical insights, ensuring our strategies are both innovative and effective.
+            </p>
+          </div>
+
+          <!-- Value 4 -->
+          <div class="p-8 border border-gray-800 reveal">
+            <div class="text-4xl mb-4">🌍</div>
+            <h3 class="text-xl font-bold mb-3">Cultural Relevance</h3>
+            <p class="text-gray-400">
+              We stay attuned to cultural shifts and emerging trends, helping brands remain relevant in a rapidly changing landscape.
+            </p>
+          </div>
+
+          <!-- Value 5 -->
+          <div class="p-8 border border-gray-800 reveal">
+            <div class="text-4xl mb-4">⚡</div>
+            <h3 class="text-xl font-bold mb-3">Agile Execution</h3>
+            <p class="text-gray-400">
+              We move quickly without sacrificing quality, adapting to new opportunities and challenges with speed and precision.
+            </p>
+          </div>
+
+          <!-- Value 6 -->
+          <div class="p-8 border border-gray-800 reveal">
+            <div class="text-4xl mb-4">🔄</div>
+            <h3 class="text-xl font-bold mb-3">Continuous Innovation</h3>
+            <p class="text-gray-400">
+              We never stop learning, experimenting, and refining our approach to stay ahead of industry trends and technologies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 px-6">
+      <div class="container mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Meet Our Team</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Team Member 1 -->
+          <div class="reveal">
+            <div class="aspect-square bg-gray-900 mb-4 relative">
+              <!-- Placeholder for image -->
+            </div>
+            <h3 class="text-xl font-bold mb-1">Sarah Johnson</h3>
+            <p class="text-gray-400 mb-3">Co-Founder & Creative Director</p>
+            <p class="text-gray-500 text-sm">
+              With 15+ years in creative direction, Sarah leads our creative vision with bold, innovative thinking.
+            </p>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="reveal">
+            <div class="aspect-square bg-gray-900 mb-4 relative">
+              <!-- Placeholder for image -->
+            </div>
+            <h3 class="text-xl font-bold mb-1">Michael Chen</h3>
+            <p class="text-gray-400 mb-3">Co-Founder & Strategy Director</p>
+            <p class="text-gray-500 text-sm">
+              Michael brings analytical precision to our creative process, ensuring strategies that deliver measurable results.
+            </p>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="reveal">
+            <div class="aspect-square bg-gray-900 mb-4 relative">
+              <!-- Placeholder for image -->
+            </div>
+            <h3 class="text-xl font-bold mb-1">Aisha Patel</h3>
+            <p class="text-gray-400 mb-3">Digital Marketing Lead</p>
+            <p class="text-gray-500 text-sm">
+              Aisha's expertise in digital channels helps our clients navigate the complex landscape of online marketing.
+            </p>
+          </div>
+
+          <!-- Team Member 4 -->
+          <div class="reveal">
+            <div class="aspect-square bg-gray-900 mb-4 relative">
+              <!-- Placeholder for image -->
+            </div>
+            <h3 class="text-xl font-bold mb-1">James Wilson</h3>
+            <p class="text-gray-400 mb-3">PR & Media Relations</p>
+            <p class="text-gray-500 text-sm">
+              James leverages his extensive media network to secure meaningful coverage for our clients.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6 bg-gray-950">
+      <div class="container mx-auto max-w-6xl text-center">
+        <h2 class="text-3xl md:text-5xl font-bold mb-6">Ready to work with us?</h2>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto mb-10">
+          Let's create something extraordinary together. Our team is ready to bring your vision to life.
+        </p>
+        <a href="contact.html" class="inline-block border border-white px-8 py-3 font-medium hover:bg-white hover:text-black transition-all duration-300">
+          Get in Touch
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-16 border-t border-gray-800">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <h3 class="text-xl font-bold mb-6">Double Trouble Studio</h3>
+          <p class="text-gray-400 mb-6">
+            We create movements, not just marketing. A creative digital agency specializing in marketing, PR, events, and celebrity collaborations.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/instagram.svg" alt="Instagram" class="w-5 h-5">
+            </a>
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/twitter.svg" alt="Twitter" class="w-5 h-5">
+            </a>
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/facebook.svg" alt="Facebook" class="w-5 h-5">
+            </a>
+            <a href="#" class="w-10 h-10 border border-white flex items-center justify-center hover:bg-white hover:text-black transition-all duration-300">
+              <img src="images/icons/linkedin.svg" alt="LinkedIn" class="w-5 h-5">
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Home</a></li>
+            <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">About</a></li>
+            <li><a href="services.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Services</a></li>
+            <li><a href="clients.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Clients</a></li>
+            <li><a href="blog.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Blog</a></li>
+            <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors relative group inline-block hover-underline">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+          <address class="not-italic text-gray-400">
+            <p class="mb-3">123 Creative Avenue</p>
+            <p class="mb-3">New York, NY 10001</p>
+            <p class="mb-3">
+              <a href="mailto:hello@doubletroublestudio.com" class="hover:text-white transition-colors">
+                hello@doubletroublestudio.com
+              </a>
+            </p>
+            <p>
+              <a href="tel:+12125551234" class="hover:text-white transition-colors">
+                +1 (212) 555-1234
+              </a>
+            </p>
+          </address>
+        </div>
+      </div>
+      
+      <div class="mt-16 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+        <p>&copy; 2023 Double Trouble Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
